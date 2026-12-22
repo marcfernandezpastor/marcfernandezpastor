@@ -5,5 +5,5 @@ I'm a student in the double degree in **Biotechnology and Computer Engineering**
 I'm interested in **bioinformatics, genomics and molecular biology**, and in how programming can help research move forward.
 
 - Languages: C, Java
-- Codewars: [![Codewars](https://www.codewars.com/users/Pastorr/badges/large)](https://www.codewars.com/users/Pastorr)
+- Codewars: [![Codewars](https://www.codewars.com/users/Pastorr/badges/small)](https://www.codewars.com/users/Pastorr)
 - LinkedIn: https://www.linkedin.com/in/marcfernandezpastor
